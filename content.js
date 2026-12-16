@@ -19,12 +19,16 @@ window.PORTFOLIO = {
     introduction: "Welcome to my personal and academic website. Here you’ll find my background, research interests, publications, and a growing collection of modeling tools.",
     // Replace these placeholder paragraphs with your biography when ready.
     background: [
-      "My biography is coming soon. This section will share my education and the work and research experiences that have shaped my interests.",
-      "I’ll also share the questions I’ve explored, the methods I’ve worked with, and how these experiences connect to my next steps in research."
+      "My background spreads across many fields: Computer Science, Mathematics, Neuroscience, Psychiatry, Economics, and Biology",
+      "Originally, in Undergrad, I studied Computer Science, with a Specialist in Machine Learning (ML), and a second Major in Mathematics at the University of Toronto. Here, I worked as a research assistant at the Vector Institute where I applied ML to cancer diagnosis and chemistry.",
+      "After Undergrad, I worked in applied ML research at Google Ads where I designed and implemented modeling changes to very large ad streams, generating very high financial impact. My projects include techniques for online learning such as multi-horizon delayed feedback modeling, feature engineering, and 0-1 engineering projects.",
+      "Now, I am working in computational neuroscience research. At Stanford University, I am currently at the Brain Stimulation Lab as a Research Data Analyst and the Brain Dynamics Lab where I am first-author on a paper decoding creative design states (More info can be found in my publications tab)."
     ],
-    interestsIntroduction: "Details about my current research interests will be added soon.",
-    // Add entries such as { title: "Research area", description: "What interests you about it." }.
-    interests: []
+    interestsIntroduction: "I have always been interested in brain computer interfaces since highschool. Now, I am applying the computer science skills I have built for this purpose back to Computational Neuroscience with a focus in creating robust brain-computer interface devices.",
+
+    interests: [{title: "Robust brain-computer interfaces", description: "Interested in exploring methods for creating robust decoders, applicable across patients and sessions."},
+                {title: "sEEG-guided DBS for treatment-resistant OCD", description: "Exploring causal machine learning learning for stimulus modeling."},
+                {title: "Multi-modal latent respresentations for fMRI, EEG, and MRI", description: "Exploring CLIP-based approaches for creating latent spaces for combining fMRI, EEG, and MRI for the purpose of creating unified representations for accurate predictions for treatment-resistant Depression."}]
   },
 
   // Newest first. Example publication:
@@ -32,7 +36,9 @@ window.PORTFOLIO = {
   //   venue: "Journal or conference", year: "2026", description: "Optional summary.",
   //   links: [{ label: "Paper", url: "https://doi.org/..." },
   //           { label: "Code", url: "https://github.com/..." }] }
-  publications: [],
+  publications: [{ title: "Decoding and Interpreting Design States from Continuous fMRI during Sketching", authors: "Vedova, C., Booras, A., Lee, Y., Auernhammer, J., Saggar, M.",
+     venue: "Preprint", year: "2026", description: "Applying explainable (XAI) reccurent neural network decoders for decoding creative design states from fMRI.",
+     links: [{ label: "Paper", url: "https://bdl.stanford.edu/papers/conor-dl.pdf" }] }]
 
   // Education is shown beneath Publications on the Publications page.
   education: [
