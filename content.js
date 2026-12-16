@@ -24,11 +24,11 @@ window.PORTFOLIO = {
       "After Undergrad, I worked in applied ML research at Google Ads where I designed and implemented modeling changes to very large ad streams, generating very high financial impact. My projects include techniques for online learning such as multi-horizon delayed feedback modeling, feature engineering, and 0-1 engineering projects.",
       "Now, I am working in computational neuroscience research. At Stanford University, I am currently at the Brain Stimulation Lab as a Research Data Analyst and the Brain Dynamics Lab where I am first-author on a paper decoding creative design states (More info can be found in my publications tab)."
     ],
-    interestsIntroduction: "I have always been interested in brain computer interfaces since highschool. Now, I am applying the computer science skills I have built for this purpose back to Computational Neuroscience with a focus in creating robust brain-computer interface devices.",
+    interestsIntroduction: "I have always been interested in brain-computer interfaces since highschool. Now, I am applying the computer science skills I have built for this purpose back to Computational Neuroscience with a focus in creating robust brain-computer interface devices and, therefore, neural decoders.",
 
     interests: [{title: "Robust brain-computer interfaces", description: "Interested in exploring methods for creating robust decoders, applicable across patients and sessions."},
-                {title: "sEEG-guided DBS for treatment-resistant OCD", description: "Exploring causal machine learning learning for stimulus modeling."},
-                {title: "Multi-modal latent respresentations for fMRI, EEG, and MRI", description: "Exploring CLIP-based approaches for creating latent spaces for combining fMRI, EEG, and MRI for the purpose of creating unified representations for accurate predictions for treatment-resistant Depression."}]
+                {title: "sEEG-guided DBS for treatment-resistant OCD", description: "Exploring causal machine learning for stimulus modeling."},
+                {title: "Multi-modal latent respresentations for fMRI, EEG, and MRI", description: "Exploring CLIP-based approaches for creating latent spaces for combining fMRI, EEG, and MRI for the purpose of creating unified representations for accurate predictions for treatment-resistant depression."}]
   },
 
   // Newest first. Example publication:
