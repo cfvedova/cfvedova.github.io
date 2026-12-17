@@ -28,7 +28,7 @@ window.PORTFOLIO = {
 
   publications: [{ title: "Decoding and Interpreting Design States from Continuous fMRI during Sketching", authors: "Vedova, C., Booras, A., Lee, Y., Auernhammer, J., Saggar, M.",
      venue: "Preprint", year: "2026", description: "Applying explainable (XAI) reccurent neural network decoders for decoding creative design states from fMRI.",
-     links: [{ label: "Paper", url: "https://bdl.stanford.edu/papers/conor-dl.pdf" }] }]
+     links: [{ label: "Paper", url: "https://bdl.stanford.edu/papers/conor-dl.pdf" }] }],
 
   education: [
     {
